@@ -37,6 +37,13 @@ function showList(array) {
 }
 
 document.addEventListener("DOMContentLoaded", (e) => {
-  // Escribe tu solución aquí
-  // Sugerencia de cómo mostrar el array => showList(strangeArray);
+  
+  // 1) Filtrar solo los elementos que sean strings
+  const solostrings = strangeArray.filter(el => typeof el === "string");
+
+  // 2) los Ordena alfabéticamente
+  const ordenados = solostrings.sort();
+
+  // 3) Mostrar los correctos
+  showList(ordenados);
 });
